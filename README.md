@@ -1,62 +1,25 @@
-# AutoCAD Basics
+# AutoCAD Basic Drawings
 
-This project contains basic AutoCAD drawings created as part of college coursework.
-It helps in understanding basic drawing and modifying commands in AutoCAD.
+**Engineering graphics · 2D CAD · Orthographic projection**
 
-## Software Used
-- AutoCAD
+[![CAD](https://img.shields.io/badge/AutoCAD-DWG-DB2777?style=for-the-badge)](#drawing-library) [![Practice](https://img.shields.io/badge/Engineering-Projection-0891B2?style=for-the-badge)](#drawing-workflow)
 
-## Topics Covered
-- Basic drawing commands
-- Modify commands
-- Dimensioning
+A small engineering-graphics portfolio containing native DWG drawings from college coursework. The published drawings focus on converting given isometric views into orthographic views.
 
-## My Screen Settings
+## Drawing library
 
-### Units
-- Type: Decimal
-- Precision: 0.00
-- Units Scale: Millimeters
-- Units for specifying intensity: International  
-- Click OK
+| Exercise | Source |
+|---|---|
+| 12a — Orthographic projection | [Open DWG](12a%20%20To%20draw%20the%20orthographic%20projection%20of%20the%20given%20isometric%20view%20of%20%20the%20object..dwg) |
+| 12b — Orthographic projection | [Open DWG](12b%20To%20draw%20the%20orthographic%20projection%20of%20the%20given%20isometric%20view%20of%20the%20object.dwg) |
 
-### Limits
-- Lower-left corner: 0,0
-- Upper-right corner: 100,100
+## Drawing workflow
+1. Download the DWG, open it in AutoCAD or a compatible DWG viewer.
+2. Use Zoom All to inspect the drawing and switch between views.
+3. Explore dimensions, drawing and modify commands, and object snaps.
 
-### Grid
-- Grid spacing: 10
+Original coursework setup: decimal units, millimeters, precision 0.00, limits (0,0)–(100,100), grid spacing 10, arrow size 3 and text height 4. These are drafting settings, not verified physical dimensions of the objects.
 
-### Zoom
-- Z → A (Zoom All)
+**Scope:** two submitted drawings; view content requires DWG-compatible software. No manufacturing validation is claimed.
 
-### Object Snap (OS)
-- Open Drafting Settings
-- Go to Object Snap tab
-- Click Select All snap modes
-- Click OK
-
-### Dimension Style Manager
-- Type D
-- Click Modify
-- Go to Symbols & Arrows → Arrow size: 3
-- Go to Text → Text height: 4
-- Click OK
-   ### ORDER 
-
-1.  cycloids → for all curve diagrams
-
-2.   points-projections → for simple points projections
-
-3.   lines-projections → straight lines
-
-4.   line-inclined → inclined lines exercises
-
-5.    polygonal-plates → polygonal lamina projections
-
-6.    solids-projections → solids like prisms, pyramids, cylinders
-
-7.    solids-development → unfolded solids
-
-8.   main (or) orthographic-projection → orthographic views from isometric
-            
+[MIT License](LICENSE) · [Project portfolio](https://github.com/akashbasina02-cloud)
