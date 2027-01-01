@@ -1,5 +1,10 @@
 # AutoCAD Basic Drawings
 
+<p align="center"><a href="#drawing-library"><img src="readme-overview.svg" width="100%" alt="AUTOCAD BASIC DRAWINGS: 02 Native DWGs; 02 True previews; 04 Integrity checks"/></a></p>
+
+[![Try: Quick start](https://img.shields.io/badge/Try-Quick%20start-16A085?style=for-the-badge)](#drawing-library) [![Inspect: Integrity manifest](https://img.shields.io/badge/Inspect-Integrity%20manifest-7C3AED?style=for-the-badge)](SHA256SUMS) [![SHA256: 4 verified files](https://img.shields.io/badge/SHA256-4%20verified%20files-1594BD?style=for-the-badge)](SHA256SUMS)
+
+
 **Engineering graphics · 2D CAD · Orthographic projection**
 
 [![CAD](https://img.shields.io/badge/AutoCAD-DWG-DB2777?style=for-the-badge)](#drawing-library) [![Practice](https://img.shields.io/badge/Engineering-Projection-0891B2?style=for-the-badge)](#drawing-workflow)
