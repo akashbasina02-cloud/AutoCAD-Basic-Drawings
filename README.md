@@ -6,6 +6,12 @@
 
 A complete branch-organized drawing portfolio, from foundational drafting and engineering curves through point, line and plate projections, solid projections, surface developments and orthographic views of isometric objects. Each original category remains in its own Git branch. The default `main` branch hosts the **collection catalogue** as well as the two orthographic drawing exercises; it does not contain copies of all the other native drawings.
 
+## Download the entire collection
+
+[Download the verified offline drawing collection ZIP](drawing-collection.zip?raw=true) · [Machine-readable drawing index (CSV)](drawing-index.csv)
+
+The ZIP includes 27 original native DWG files and all 27 authentic embedded PNG previews, separated by the eight original branch topics. Short exercise IDs make offline paths manageable; the CSV preserves the original filenames, exact Git blob identifiers, byte sizes, SHA-256 checksums and direct source links. Every drawing byte was matched to its current GitHub branch blob and rechecked after packaging. The .bak backup is excluded. No geometry or classroom dimensions were independently measured.
+
 ## Drawing library
 
 Select a category to open its branch-specific drawing library, original DWG links, embedded preview gallery and integrity manifest. No branch switching is necessary to follow the links below.
