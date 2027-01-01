@@ -19,12 +19,29 @@ A small engineering-graphics portfolio containing native DWG drawings from colle
 |---|---|
 | ![12a DWG preview](orthographic-12a-preview.png) | ![12b DWG preview](orthographic-12b-preview.png) |
 
-The original 256 × 102 PNG previews were extracted from the two submitted DWG files, not generated or redrawn. Both source files have the AutoCAD 2018–2020 DWG signature. Open the native DWG to inspect precise geometry and dimensions.
+The 256 × 102 PNG previews preserve the pixels from the native DWG embedded previews, not generated or redrawn. A repeat check of the two current GitHub DWG binaries confirmed the `AC1032` AutoCAD 2018-format signature and pixel-for-pixel agreement with their published preview PNGs; the stored PNG byte streams are not identical. Open the native DWG to inspect precise geometry and dimensions.
 
 ## Drawing workflow
 1. Download the DWG, open it in AutoCAD or a compatible DWG viewer.
-2. Use Zoom All to inspect the drawing and switch between views.
-3. Explore dimensions, drawing and modify commands, and object snaps.
+2. Use Zoom Extents to fit the visible objects; inspect the model space and layouts without modifying the original file.
+3. Inspect the view outlines, hidden edges (where present), and projection alignment. For front/top/side views, cross-check shared widths, heights and depths.
+4. Use the viewer's layer and object-properties controls to inspect linework and any existing annotations. Confirm the drawing units before measuring; a thumbnail is not a dimensioned drawing.
+5. If you need to experiment with editing, save a copy under a new filename first.
+
+## Source integrity and inspection limits
+
+| Source | Bytes | Header | Preview |
+|---|---:|---|---|
+| Exercise 12a | 61,466 | `AC1032` | 256 × 102, matching embedded pixels |
+| Exercise 12b | 43,091 | `AC1032` | 256 × 102, matching embedded pixels |
+
+The [SHA256SUMS](SHA256SUMS) file records hashes for the original DWGs and published PNG previews. Verify downloaded bytes from the repository root on Linux or WSL using:
+
+```bash
+sha256sum -c SHA256SUMS
+```
+
+On Windows PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath 'filename.dwg'` and compare against the manifest. These checks establish file identity and thumbnail provenance only; they do not verify complete CAD geometry, tolerances, projection conventions, or manufacturing readiness.
 
 Original coursework setup: decimal units, millimeters, precision 0.00, limits (0,0)–(100,100), grid spacing 10, arrow size 3 and text height 4. These are drafting settings, not verified physical dimensions of the objects.
 
